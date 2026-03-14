@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Registration Successful</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background: linear-gradient(to right,#25d3d0,#2f8cbb);
+min-height:100vh;
+}
+
+.success-card{
+border-radius:15px;
+}
+
+.navbar{
+background:#212529;
+}
+
+.footer{
+background:#212529;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-dark">
+<div class="container">
+<span class="navbar-brand">Full Stack Internship Project</span>
+</div>
+</nav>
+
+
+<!-- Success Card -->
+
+<div class="container mt-5">
+<div class="row justify-content-center">
+<div class="col-lg-4">
+
+<div class="card success-card p-4 shadow text-center">
+
+<h2 class="text-success mb-3">Registration Successful!</h2>
+
+<p><strong>Name:</strong> <%= user.name %></p>
+
+<p><strong>Email:</strong> <%= user.email %></p>
+
+<a href="/" class="btn btn-primary mt-3 w-100">
+Register Another User
+</a>
+
+<a href="/api/users" class="btn btn-success mt-2 w-100">
+View All Users (API)
+</a>
+
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- Footer -->
+
+<div class="footer">
+© 2026 Full Stack Development Internship | Built by Charan
+</div>
+
+</body>
+</html>
